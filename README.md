@@ -37,22 +37,22 @@ Total: **2,300,253** lines of code across **11044** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 253 · **Forks**: 499 · **Open issues**: 233 · **Contributors**: 582
+- **Stars**: 253 · **Forks**: 500 · **Open issues**: 233 · **Contributors**: 582
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 1634 · **Open PRs**: 58 · **Closed issues**: 215 · **Open issues**: 18 · **Commits**: 6093
+- **Releases**: 1 · **Merged PRs**: 1635 · **Open PRs**: 51 · **Closed issues**: 215 · **Open issues**: 18 · **Commits**: 6093
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 17 | 23 | 0 | 2 | 4 |
-| last60d | 2026-10-18 | 0 | 30 | 30 | 0 | 4 | 23 |
-| 90d | 2026-09-18 | 0 | 45 | 34 | 2 | 7 | 42 |
-| last180d | 2026-06-20 | 0 | 98 | 51 | 5 | 10 | 88 |
-| 360d | 2025-12-22 | 0 | 172 | 57 | 9 | 11 | 169 |
-| last720d | 2024-12-27 | 0 | 315 | 58 | 28 | 12 | 537 |
+| 30d | 2026-11-18 | 0 | 18 | 16 | 0 | 2 | 4 |
+| last60d | 2026-10-19 | 0 | 31 | 23 | 0 | 4 | 23 |
+| 90d | 2026-09-19 | 0 | 46 | 27 | 2 | 7 | 42 |
+| last180d | 2026-06-21 | 0 | 99 | 44 | 5 | 10 | 88 |
+| 360d | 2025-12-23 | 0 | 172 | 50 | 9 | 11 | 169 |
+| last720d | 2024-12-28 | 0 | 316 | 51 | 28 | 12 | 537 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for oc lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T06:39:27Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:25:55Z._
