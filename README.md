@@ -24,6 +24,16 @@ Total: **2,300,253** lines of code across **11044** files in the top 5 languages
 | AssemblyGAS | 29,976 | 2,328 | 3,877 | 108 |
 | Protobuf | 11,188 | 31,355 | 6,512 | 92 |
 
+## OpenSSF Scorecard
+
+Overall score: **6.3 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
+
 ## Source
 
 - **Upstream**: <https://github.com/openshift/oc>
@@ -41,18 +51,18 @@ Total: **2,300,253** lines of code across **11044** files in the top 5 languages
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 1635 · **Open PRs**: 51 · **Closed issues**: 215 · **Open issues**: 18 · **Commits**: 6093
+- **Releases**: 1 · **Merged PRs**: 1635 · **Open PRs**: 52 · **Closed issues**: 215 · **Open issues**: 18 · **Commits**: 6093
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 18 | 16 | 0 | 2 | 4 |
-| last60d | 2026-10-19 | 0 | 31 | 23 | 0 | 4 | 23 |
-| 90d | 2026-09-19 | 0 | 46 | 27 | 2 | 7 | 42 |
-| last180d | 2026-06-21 | 0 | 99 | 44 | 5 | 10 | 88 |
-| 360d | 2025-12-23 | 0 | 172 | 50 | 9 | 11 | 169 |
-| last720d | 2024-12-28 | 0 | 316 | 51 | 28 | 12 | 537 |
+| 30d | 2026-11-19 | 0 | 18 | 17 | 0 | 2 | 4 |
+| last60d | 2026-10-20 | 0 | 31 | 24 | 0 | 4 | 23 |
+| 90d | 2026-09-20 | 0 | 46 | 28 | 2 | 7 | 42 |
+| last180d | 2026-06-22 | 0 | 99 | 45 | 5 | 10 | 88 |
+| 360d | 2025-12-24 | 0 | 172 | 51 | 8 | 11 | 169 |
+| last720d | 2024-12-29 | 0 | 316 | 52 | 28 | 12 | 537 |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for oc lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:25:55Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:12:02Z._
