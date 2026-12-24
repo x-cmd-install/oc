@@ -24,6 +24,16 @@ Total: **2,300,253** lines of code across **11044** files in the top 5 languages
 | AssemblyGAS | 29,976 | 2,328 | 3,877 | 108 |
 | Protobuf | 11,188 | 31,355 | 6,512 | 92 |
 
+## OpenSSF Scorecard
+
+Overall score: **6.3 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
+
 ## Source
 
 - **Upstream**: <https://github.com/openshift/oc>
@@ -37,31 +47,22 @@ Total: **2,300,253** lines of code across **11044** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 253 · **Forks**: 501 · **Open issues**: 233 · **Contributors**: 580
+- **Stars**: 253 · **Forks**: 502 · **Open issues**: 233 · **Contributors**: 580
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 1636 · **Open PRs**: 52 · **Closed issues**: 215 · **Open issues**: 18 · **Commits**: 6093
+- **Releases**: 1 · **Merged PRs**: 1636 · **Open PRs**: 63 · **Closed issues**: 215 · **Open issues**: 18 · **Commits**: 6093
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 17 | 15 | 0 | 2 | 2 |
-| last60d | 2026-10-24 | 0 | 32 | 21 | 0 | 3 | 22 |
-| 90d | 2026-09-24 | 0 | 39 | 28 | 2 | 7 | 41 |
-| last180d | 2026-06-26 | 0 | 99 | 45 | 5 | 10 | 83 |
-| 360d | 2025-12-28 | 0 | 173 | 51 | 8 | 11 | 169 |
-| last720d | 2025-01-02 | 0 | 317 | 52 | 28 | 12 | 537 |
-
-## Distribution status
-
-Reported by **64** distros on [repology.org](https://repology.org/project/oc). **1** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.5.10` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.22.0` | ⚠️ outdated |
+| 30d | 2026-11-24 | 0 | 17 | 26 | 0 | 2 | 0 |
+| last60d | 2026-10-25 | 0 | 32 | 32 | 0 | 3 | 0 |
+| 90d | 2026-09-25 | 0 | 39 | 39 | 2 | 6 | 0 |
+| last180d | 2026-06-27 | 0 | 99 | 56 | 5 | 10 | 0 |
+| 360d | 2025-12-29 | 0 | 173 | 62 | 8 | 11 | 0 |
+| last720d | 2025-01-03 | 0 | 317 | 63 | 28 | 12 | 537 |
 
 ## Improve this data
 
@@ -72,4 +73,4 @@ Install metadata for oc lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:57:24Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:05:12Z._
