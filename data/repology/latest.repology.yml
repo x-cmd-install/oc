@@ -2,8 +2,8 @@
   subrepo: devops
   binname: oc
   visiblename: oc
-  version: 5.0.3
-  origversion: 5.0.3-1~ops2deb
+  version: 4.22.1
+  origversion: 4.22.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -11,8 +11,8 @@
   subrepo: devops
   binname: oc
   visiblename: oc
-  version: 5.0.4
-  origversion: 5.0.4-1~ops2deb
+  version: 4.22.0
+  origversion: 4.22.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -174,9 +174,36 @@
   subrepo: devops
   binname: oc
   visiblename: oc
+  version: 5.0.7
+  origversion: 5.0.7-1~ops2deb
+  status: newest
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: oc
+  visiblename: oc
   version: 5.0.5
   origversion: 5.0.5-1~ops2deb
-  status: newest
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: oc
+  visiblename: oc
+  version: 5.0.4
+  origversion: 5.0.4-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: oc
+  visiblename: oc
+  version: 5.0.3
+  origversion: 5.0.3-1~ops2deb
+  status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
@@ -390,24 +417,6 @@
   subrepo: devops
   binname: oc
   visiblename: oc
-  version: 4.22.1
-  origversion: 4.22.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: oc
-  visiblename: oc
-  version: 4.22.0
-  origversion: 4.22.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: oc
-  visiblename: oc
   version: 4.21.18
   origversion: 4.21.18-1~ops2deb
   status: legacy
@@ -590,15 +599,6 @@
   visiblename: oc
   version: 4.20.1
   origversion: 4.20.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: oc
-  visiblename: oc
-  version: 4.20.0
-  origversion: 4.20.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
