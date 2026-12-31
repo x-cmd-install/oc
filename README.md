@@ -51,18 +51,27 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 1636 · **Open PRs**: 68 · **Closed issues**: 215 · **Open issues**: 18 · **Commits**: 6093
+- **Releases**: 1 · **Merged PRs**: 1636 · **Open PRs**: 69 · **Closed issues**: 215 · **Open issues**: 18 · **Commits**: 6093
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 9 | 30 | 0 | 2 | 2 |
-| last60d | 2026-10-31 | 0 | 30 | 37 | 0 | 3 | 13 |
-| 90d | 2026-10-01 | 0 | 37 | 43 | 1 | 6 | 37 |
-| last180d | 2026-07-03 | 0 | 96 | 60 | 5 | 10 | 81 |
-| 360d | 2026-01-04 | 0 | 173 | 67 | 8 | 11 | 166 |
-| last720d | 2025-01-09 | 0 | 317 | 68 | 28 | 12 | 536 |
+| 30d | 2026-12-01 | 0 | 9 | 28 | 0 | 1 | 0 |
+| last60d | 2026-11-01 | 0 | 30 | 38 | 0 | 3 | 0 |
+| 90d | 2026-10-02 | 0 | 37 | 44 | 1 | 6 | 0 |
+| last180d | 2026-07-04 | 0 | 96 | 61 | 5 | 10 | 0 |
+| 360d | 2026-01-05 | 0 | 172 | 68 | 8 | 11 | 0 |
+| last720d | 2025-01-10 | 0 | 317 | 69 | 28 | 12 | 536 |
+
+## Distribution status
+
+Reported by **64** distros on [repology.org](https://repology.org/project/oc). **1** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.5.10` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.22.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +82,4 @@ Install metadata for oc lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:14:15Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:15:57Z._
