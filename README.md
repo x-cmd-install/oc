@@ -47,31 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 253 · **Forks**: 502 · **Open issues**: 233 · **Contributors**: 579
+- **Stars**: 253 · **Forks**: 502 · **Open issues**: 233 · **Contributors**: 577
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 1636 · **Open PRs**: 69 · **Closed issues**: 215 · **Open issues**: 18 · **Commits**: 6093
+- **Releases**: 1 · **Merged PRs**: 1636 · **Open PRs**: 68 · **Closed issues**: 215 · **Open issues**: 18 · **Commits**: 6093
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 9 | 28 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 0 | 30 | 38 | 0 | 3 | 0 |
-| 90d | 2026-10-02 | 0 | 37 | 44 | 1 | 6 | 0 |
-| last180d | 2026-07-04 | 0 | 96 | 61 | 5 | 10 | 0 |
-| 360d | 2026-01-05 | 0 | 172 | 68 | 8 | 11 | 0 |
-| last720d | 2025-01-10 | 0 | 317 | 69 | 28 | 12 | 536 |
-
-## Distribution status
-
-Reported by **64** distros on [repology.org](https://repology.org/project/oc). **1** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.5.10` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.22.0` | ⚠️ outdated |
+| 30d | 2026-12-02 | 0 | 7 | 28 | 0 | 1 | 2 |
+| last60d | 2026-11-02 | 0 | 26 | 37 | 0 | 2 | 13 |
+| 90d | 2026-10-03 | 0 | 37 | 44 | 1 | 6 | 37 |
+| last180d | 2026-07-05 | 0 | 96 | 61 | 5 | 10 | 81 |
+| 360d | 2026-01-06 | 0 | 172 | 67 | 8 | 11 | 166 |
+| last720d | 2025-01-11 | 0 | 317 | 68 | 28 | 12 | 535 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for oc lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:15:57Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:36:13Z._
