@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.0.0-alpha.0"
   latestRelease: ""
   latestPrerelease: "v0.0.0-alpha.0"
-  collectedAt: 2027-01-01T07:35:36Z
+  collectedAt: 2027-01-02T07:10:31Z
 timeline:
   created: 2019-05-28
   lastCommit: 2026-12-15
@@ -19,8 +19,8 @@ popularity:
   watcher: 19
   fork: 502
   release: 1
-  contributor: 577
-  pullRequest: 2318
+  contributor: 576
+  pullRequest: 2320
   issue: 233
 language:
   Go: 5307511
@@ -30,63 +30,63 @@ language:
 totalBytes: 5338201
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 7
-    openPR: 28
+    mergedPR: 6
+    openPR: 30
     closedIssue: 0
     openIssue: 1
     commit: 2
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 26
-    openPR: 37
+    openPR: 39
     closedIssue: 0
     openIssue: 2
     commit: 13
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 37
-    openPR: 44
+    openPR: 46
     closedIssue: 1
     openIssue: 6
     commit: 37
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
-    mergedPR: 96
-    openPR: 61
+    mergedPR: 95
+    openPR: 62
     closedIssue: 5
     openIssue: 10
     commit: 81
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
-    mergedPR: 172
-    openPR: 67
+    mergedPR: 171
+    openPR: 69
     closedIssue: 8
     openIssue: 11
     commit: 166
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 317
-    openPR: 68
+    openPR: 70
     closedIssue: 28
     openIssue: 12
     commit: 535
 total:
   release: 1
   mergedPR: 1636
-  openPR: 68
+  openPR: 70
   closedIssue: 215
   openIssue: 18
   commit: 6093
 ---
 path: /home/runner/.x-repo/github.com/openshift/oc
-collectedAt: 2027-01-01T07:35:52Z
+collectedAt: 2027-01-02T07:10:49Z
 loc:
   Go:
     code: 2072861
